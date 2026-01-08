@@ -1,1 +1,0 @@
-# demotivator-bot
